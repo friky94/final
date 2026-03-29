@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Calendrier Administratif IA 2026 — Dates DGFIP, Paies, Échéances Fonction Publique</title>
+
+<!-- ═══ SEO ═══ -->
+<meta name="description" content="Calendrier gratuit pour les agents de la fonction publique. Dates DGFIP 2026, jours de paie, fériés, CAF, CPAM, concours. Installable sur mobile, fonctionne hors ligne.">
+<meta name="keywords" content="calendrier fonction publique 2026, dates paie fonctionnaires, DGFIP 2026, échéances administratives, agent état, calendrier administratif, dates CAF 2026">
+<meta name="author" content="Calendrier Administratif IA">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://friky94.github.io/calendrier-admin/">
+<meta http-equiv="content-language" content="fr">
+<!-- Open Graph -->
+<meta property="og:title" content="Calendrier Administratif IA — Fonction Publique 2026">
+<meta property="og:description" content="Toutes vos échéances en un seul calendrier : DGFIP, paies, fériés, CAF, CPAM. Gratuit et installable sur mobile.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://friky94.github.io/calendrier-admin/">
+<meta property="og:image" content="https://friky94.github.io/calendrier-admin/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Calendrier Administratif IA">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calendrier Administratif IA — Fonction Publique 2026">
+<meta name="twitter:description" content="Dates DGFIP, paies, fériés, CAF, CPAM. Gratuit et installable sur mobile.">
+<meta name="twitter:image" content="https://friky94.github.io/calendrier-admin/og-image.png">
+<!-- PWA -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#003189">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CalAdmin">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
+<!-- JSON-LD -->
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Calendrier Administratif IA","description":"Calendrier intelligent pour les agents de la fonction publique française. Dates DGFIP 2026, paies, fériés, CAF, CPAM, concours.","url":"https://friky94.github.io/calendrier-admin/","applicationCategory":"ProductivityApplication","operatingSystem":"Web, Android, iOS","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"inLanguage":"fr-FR","isAccessibleForFree":true}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Marianne:wght@400;500;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bleu:#003189;--rouge:#EF4135;--or:#C9A227;--vert:#1a7f4b;
+  --bg:#F4F6FB;--card:#FFF;--text:#1a1a2e;--muted:#6b7280;
+  --border:#dde3f0;--shadow:0 4px 24px rgba(0,49,137,.10);
+  --radius:16px;--transition:.25s cubic-bezier(.4,0,.2,1);
+}
+[data-theme="dark"]{
+  --bg:#0b0e1a;--card:#131828;--text:#e8ecf5;--muted:#8892a8;
+  --border:#1e2540;--shadow:0 4px 24px rgba(0,0,0,.40);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{font-size:16px;scroll-behavior:smooth;}
+body{font-family:'Marianne','Segoe UI',sans-serif;background:var(--bg);color:var(--text);min-height:100vh;transition:background var(--transition),color var(--transition);}
+
+/* HEADER */
+header{background:var(--bleu);color:#fff;padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:72px;position:sticky;top:0;z-index:200;box-shadow:0 2px 20px rgba(0,0,0,.25);}
+.header-left{display:flex;align-items:center;gap:1.1rem;}
+.flag{width:44px;height:30px;border-radius:4px;overflow:hidden;display:flex;box-shadow:0 2px 8px rgba(0,0,0,.3);flex-shrink:0;}
+.flag span{flex:1;}.flag .f-bl{background:#002395;}.flag .f-wh{background:#EDEDED;}.flag .f-rd{background:#ED2939;}
+.header-title h1{font-size:1.05rem;font-weight:700;letter-spacing:.03em;}
+.header-title p{font-size:.72rem;opacity:.72;font-style:italic;font-family:'Spectral',serif;letter-spacing:.12em;}
+.motto{font-family:'Spectral',serif;font-size:.78rem;opacity:.85;letter-spacing:.04em;font-style:italic;display:none;}
+@media(min-width:700px){.motto{display:block;}}
+.header-right{display:flex;align-items:center;gap:.6rem;}
+.theme-toggle{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);border-radius:50px;padding:6px 14px;cursor:pointer;display:flex;align-items:center;gap:7px;font-size:.8rem;color:#fff;transition:background var(--transition);white-space:nowrap;}
+.theme-toggle:hover{background:rgba(255,255,255,.25);}
+.toggle-icon{font-size:1rem;transition:transform .4s;}
+[data-theme="dark"] .toggle-icon{transform:rotate(180deg);}
+.tricolor-bar{height:5px;background:linear-gradient(90deg,#002395 33.3%,#EDEDED 33.3% 66.6%,#ED2939 66.6%);}
+
+/* LAYOUT */
+main{max-width:1200px;margin:0 auto;padding:2rem 1.5rem 4rem;display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+@media(max-width:860px){main{grid-template-columns:1fr;}}
+.section-title{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--bleu);margin-bottom:1rem;display:flex;align-items:center;gap:.5rem;}
+[data-theme="dark"] .section-title{color:#7fa8ff;}
+.section-title::after{content:'';flex:1;height:1px;background:var(--border);}
+.card{background:var(--card);border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);border:1px solid var(--border);transition:box-shadow var(--transition),background var(--transition);animation:fadeIn .4s ease both;}
+.card:nth-child(2){animation-delay:.08s;}.card:nth-child(3){animation-delay:.14s;}
+
+/* ═══ UPCOMING FILTER TABS ═══ */
+.filter-tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin-bottom:.8rem;}
+.filter-tab{padding:4px 10px;border-radius:20px;font-size:.68rem;font-weight:700;cursor:pointer;border:1.5px solid var(--border);background:var(--bg);color:var(--muted);transition:all var(--transition);letter-spacing:.04em;}
+.filter-tab:hover{border-color:var(--bleu);color:var(--bleu);}
+.filter-tab.active{background:var(--bleu);color:#fff;border-color:var(--bleu);}
+[data-theme="dark"] .filter-tab.active{background:#3366cc;}
+
+/* SERVICES */
+.services-grid{display:grid;grid-template-columns:1fr 1fr;gap:.85rem;}
+.service-btn{display:flex;flex-direction:column;align-items:flex-start;gap:.45rem;padding:1rem 1.1rem;border-radius:12px;border:2px solid var(--border);background:var(--bg);cursor:pointer;text-decoration:none;color:var(--text);transition:all var(--transition);position:relative;overflow:hidden;}
+.service-btn::before{content:'';position:absolute;left:0;top:0;bottom:0;width:4px;background:var(--bleu);border-radius:4px 0 0 4px;transform:scaleY(0);transition:transform var(--transition);}
+.service-btn:hover{border-color:var(--bleu);box-shadow:var(--shadow);transform:translateY(-3px);}
+.service-btn:hover::before{transform:scaleY(1);}
+.service-btn:active{transform:translateY(-1px) scale(.98);}
+.svc-icon{font-size:1.5rem;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border-radius:10px;background:rgba(0,49,137,.08);transition:background var(--transition),transform var(--transition);}
+[data-theme="dark"] .svc-icon{background:rgba(100,140,255,.12);}
+.service-btn:hover .svc-icon{background:rgba(0,49,137,.15);transform:scale(1.1);}
+.svc-label{font-size:.82rem;font-weight:600;line-height:1.3;}
+.svc-sub{font-size:.68rem;color:var(--muted);}
+.svc-arrow{position:absolute;right:10px;top:50%;transform:translateY(-50%) translateX(4px);opacity:0;font-size:.85rem;color:var(--bleu);transition:all var(--transition);}
+.service-btn:hover .svc-arrow{opacity:1;transform:translateY(-50%) translateX(0);}
+
+/* CALENDRIER */
+.calendar-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:1.2rem;}
+.cal-nav{background:var(--bg);border:1px solid var(--border);border-radius:8px;width:34px;height:34px;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:1.1rem;color:var(--text);transition:all var(--transition);}
+.cal-nav:hover{background:var(--bleu);color:#fff;border-color:var(--bleu);}
+.cal-month-year{font-size:1rem;font-weight:700;text-transform:capitalize;letter-spacing:.02em;}
+.cal-today-btn{font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:20px;border:1px solid var(--border);background:var(--bg);color:var(--muted);cursor:pointer;transition:all var(--transition);margin-top:4px;}
+.cal-today-btn:hover{border-color:var(--bleu);color:var(--bleu);}
+.cal-grid{display:grid;grid-template-columns:repeat(7,1fr);gap:3px;}
+.cal-dow{text-align:center;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:.3rem 0;}
+.cal-day{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;border-radius:10px;font-size:.82rem;font-weight:500;cursor:pointer;position:relative;transition:all var(--transition);min-height:36px;border:2px solid transparent;}
+.cal-day:not(.empty):hover{background:rgba(0,49,137,.08);border-color:rgba(0,49,137,.2);transform:scale(1.1);z-index:1;}
+[data-theme="dark"] .cal-day:not(.empty):hover{background:rgba(100,140,255,.12);}
+.cal-day.empty{opacity:0;pointer-events:none;}
+.cal-day.today{background:var(--bleu);color:#fff;font-weight:700;box-shadow:0 2px 12px rgba(0,49,137,.35);}
+.cal-day.today:hover{background:#00247a;transform:scale(1.08);}
+.cal-day.ferie{background:rgba(239,65,53,.10);color:var(--rouge);font-weight:700;}
+[data-theme="dark"] .cal-day.ferie{background:rgba(239,65,53,.18);}
+.cal-day.paie{background:rgba(201,162,39,.13);font-weight:700;color:#8a6900;}
+[data-theme="dark"] .cal-day.paie{background:rgba(201,162,39,.20);color:var(--or);}
+.cal-day.weekend{opacity:.5;}
+.cal-day.has-note{outline:2px solid var(--vert);outline-offset:1px;}
+.cal-day.has-alarm{outline:2px solid var(--rouge);outline-offset:1px;}
+.cal-day.has-note.has-alarm{outline:2px solid var(--or);outline-offset:1px;}
+.cal-day.has-dgfip{background:rgba(239,65,53,.06);font-weight:600;}
+.cal-day.has-caf{background:rgba(139,92,246,.08);font-weight:600;}
+.day-dots{position:absolute;bottom:3px;display:flex;gap:2px;align-items:center;}
+.day-dot{width:5px;height:5px;border-radius:50%;}
+.cal-day.sel{border-color:var(--bleu)!important;box-shadow:0 0 0 3px rgba(0,49,137,.18);}
+[data-theme="dark"] .cal-day.sel{box-shadow:0 0 0 3px rgba(100,140,255,.25);}
+
+/* PANNEAU DETAIL */
+.day-detail{margin-top:1rem;padding:1rem 1.1rem;border-radius:12px;background:var(--bg);border:1px solid var(--border);display:none;animation:slideDown .25s ease;}
+.day-detail.visible{display:block;}
+.dd-header{display:flex;align-items:center;justify-content:space-between;margin-bottom:.75rem;}
+.dd-date{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.12em;color:var(--muted);}
+.dd-add-btn{background:var(--bleu);color:#fff;border:none;border-radius:8px;padding:5px 12px;font-size:.75rem;font-weight:700;cursor:pointer;display:flex;align-items:center;gap:5px;transition:background var(--transition);}
+.dd-add-btn:hover{background:#00247a;}
+.dd-events{display:flex;flex-direction:column;gap:.4rem;}
+.dd-event{display:flex;align-items:flex-start;gap:.6rem;font-size:.82rem;font-weight:500;padding:.5rem .75rem;border-radius:8px;line-height:1.4;}
+.ev-today{background:rgba(0,49,137,.08);color:var(--bleu);}
+.ev-ferie{background:rgba(239,65,53,.09);color:var(--rouge);}
+.ev-paie{background:rgba(201,162,39,.12);color:#8a6900;}
+[data-theme="dark"] .ev-paie{color:var(--or);}
+.ev-note{background:rgba(26,127,75,.09);color:var(--vert);position:relative;flex-direction:column;align-items:stretch;}
+[data-theme="dark"] .ev-note{background:rgba(26,127,75,.15);}
+.ev-alarm{background:rgba(239,65,53,.07);color:var(--rouge);flex-direction:column;align-items:stretch;}
+[data-theme="dark"] .ev-alarm{background:rgba(239,65,53,.14);}
+.ev-dgfip{background:rgba(239,65,53,.07);color:#b91c1c;}
+[data-theme="dark"] .ev-dgfip{background:rgba(239,65,53,.14);color:#f87171;}
+.ev-caf{background:rgba(139,92,246,.08);color:#6d28d9;}
+[data-theme="dark"] .ev-caf{background:rgba(139,92,246,.15);color:#a78bfa;}
+.ev-cpam{background:rgba(6,182,212,.08);color:#0e7490;}
+[data-theme="dark"] .ev-cpam{background:rgba(6,182,212,.15);color:#67e8f9;}
+.ev-retraite{background:rgba(249,115,22,.08);color:#c2410c;}
+[data-theme="dark"] .ev-retraite{background:rgba(249,115,22,.15);color:#fb923c;}
+.ev-carriere{background:rgba(236,72,153,.08);color:#be185d;}
+[data-theme="dark"] .ev-carriere{background:rgba(236,72,153,.15);color:#f472b6;}
+.ev-row{display:flex;align-items:flex-start;gap:.6rem;}
+.ev-actions{display:flex;gap:.4rem;margin-top:.35rem;padding-top:.35rem;border-top:1px solid rgba(0,0,0,.06);}
+[data-theme="dark"] .ev-actions{border-top:1px solid rgba(255,255,255,.06);}
+.ev-action-btn{font-size:.68rem;font-weight:700;padding:3px 8px;border-radius:6px;border:none;cursor:pointer;transition:all var(--transition);}
+.btn-delete{background:rgba(239,65,53,.12);color:var(--rouge);}
+.btn-delete:hover{background:rgba(239,65,53,.25);}
+.dd-empty{font-size:.8rem;color:var(--muted);font-style:italic;}
+
+/* LEGEND */
+.legend{display:flex;flex-wrap:wrap;gap:.85rem;margin-top:1rem;padding-top:1rem;border-top:1px solid var(--border);}
+.legend-item{display:flex;align-items:center;gap:.4rem;font-size:.72rem;color:var(--muted);}
+.legend-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0;}
+.legend-ring{width:10px;height:10px;border-radius:50%;border:2px solid;flex-shrink:0;}
+
+/* UPCOMING */
+.upcoming-list{display:flex;flex-direction:column;gap:.65rem;margin-top:.5rem;}
+.upcoming-item{display:flex;align-items:center;gap:.9rem;padding:.75rem 1rem;border-radius:10px;background:var(--bg);border:1px solid var(--border);transition:all var(--transition);}
+.upcoming-item:hover{transform:translateX(4px);box-shadow:var(--shadow);}
+.upcoming-date-box{width:44px;height:44px;border-radius:10px;display:flex;flex-direction:column;align-items:center;justify-content:center;flex-shrink:0;}
+.upcoming-date-box.type-paie{background:rgba(201,162,39,.15);}
+.upcoming-date-box.type-ferie{background:rgba(239,65,53,.12);}
+.upcoming-date-box.type-note{background:rgba(26,127,75,.12);}
+.upcoming-date-box.type-alarm{background:rgba(239,65,53,.12);}
+.upcoming-date-box.type-dgfip{background:rgba(239,65,53,.10);}
+.upcoming-date-box.type-caf{background:rgba(139,92,246,.10);}
+.upcoming-date-box.type-cpam{background:rgba(6,182,212,.10);}
+.upcoming-date-box.type-retraite{background:rgba(249,115,22,.10);}
+.upcoming-date-box.type-carriere{background:rgba(236,72,153,.10);}
+[data-theme="dark"] .upcoming-date-box.type-paie{background:rgba(201,162,39,.22);}
+[data-theme="dark"] .upcoming-date-box.type-ferie{background:rgba(239,65,53,.20);}
+[data-theme="dark"] .upcoming-date-box.type-note{background:rgba(26,127,75,.20);}
+[data-theme="dark"] .upcoming-date-box.type-alarm{background:rgba(239,65,53,.22);}
+.ud-day{font-size:1.1rem;font-weight:700;line-height:1;}
+.type-paie .ud-day{color:#8a6900;}.type-ferie .ud-day{color:var(--rouge);}
+.type-note .ud-day{color:var(--vert);}.type-alarm .ud-day{color:var(--rouge);}
+.type-dgfip .ud-day{color:#b91c1c;}.type-caf .ud-day{color:#6d28d9;}
+.type-cpam .ud-day{color:#0e7490;}.type-retraite .ud-day{color:#c2410c;}
+.type-carriere .ud-day{color:#be185d;}
+[data-theme="dark"] .type-paie .ud-day{color:var(--or);}
+.ud-month{font-size:.6rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);}
+.upcoming-info{flex:1;min-width:0;}
+.upcoming-title{font-size:.83rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+.upcoming-sub{font-size:.71rem;color:var(--muted);margin-top:1px;}
+.upcoming-tag{font-size:.65rem;font-weight:700;padding:3px 8px;border-radius:20px;letter-spacing:.06em;flex-shrink:0;}
+.tag-paie{background:rgba(201,162,39,.15);color:#8a6900;}
+.tag-ferie{background:rgba(239,65,53,.12);color:var(--rouge);}
+.tag-note{background:rgba(26,127,75,.12);color:var(--vert);}
+.tag-alarm{background:rgba(239,65,53,.12);color:var(--rouge);}
+.tag-dgfip{background:rgba(239,65,53,.10);color:#b91c1c;}
+.tag-caf{background:rgba(139,92,246,.10);color:#6d28d9;}
+.tag-cpam{background:rgba(6,182,212,.10);color:#0e7490;}
+.tag-retraite{background:rgba(249,115,22,.10);color:#c2410c;}
+.tag-carriere{background:rgba(236,72,153,.10);color:#be185d;}
+[data-theme="dark"] .tag-paie{background:rgba(201,162,39,.22);color:var(--or);}
+[data-theme="dark"] .tag-ferie{background:rgba(239,65,53,.22);}
+[data-theme="dark"] .tag-note{background:rgba(26,127,75,.22);}
+[data-theme="dark"] .tag-alarm{background:rgba(239,65,53,.22);}
+
+/* ══ MODAL ══ */
+.modal-backdrop{position:fixed;inset:0;background:rgba(0,0,0,.5);backdrop-filter:blur(4px);z-index:500;display:none;align-items:center;justify-content:center;padding:1rem;animation:fadeIn .2s ease;}
+.modal-backdrop.open{display:flex;}
+.modal{background:var(--card);border-radius:20px;padding:1.75rem;width:100%;max-width:480px;box-shadow:0 20px 60px rgba(0,0,0,.3);animation:slideUp .3s ease;border:1px solid var(--border);}
+.modal-title{font-size:1rem;font-weight:700;margin-bottom:.25rem;display:flex;align-items:center;gap:.6rem;}
+.modal-date-label{font-size:.72rem;color:var(--muted);margin-bottom:1.25rem;font-family:'Spectral',serif;font-style:italic;}
+.modal-tabs{display:flex;gap:.5rem;margin-bottom:1.25rem;}
+.m-tab{flex:1;padding:.55rem;border-radius:10px;border:2px solid var(--border);background:var(--bg);color:var(--muted);font-size:.78rem;font-weight:700;cursor:pointer;transition:all var(--transition);text-align:center;}
+.m-tab.active{border-color:var(--bleu);background:rgba(0,49,137,.08);color:var(--bleu);}
+[data-theme="dark"] .m-tab.active{background:rgba(100,140,255,.12);}
+.m-tab.tab-alarm.active{border-color:var(--rouge);background:rgba(239,65,53,.08);color:var(--rouge);}
+.tab-panel{display:none;flex-direction:column;gap:.85rem;animation:fadeIn .2s ease;}
+.tab-panel.active{display:flex;}
+label.field-label{font-size:.75rem;font-weight:700;color:var(--muted);display:block;margin-bottom:.3rem;letter-spacing:.06em;text-transform:uppercase;}
+textarea.field-input,input.field-input,select.field-input{width:100%;padding:.65rem .9rem;border-radius:10px;border:2px solid var(--border);background:var(--bg);color:var(--text);font-family:inherit;font-size:.85rem;transition:border-color var(--transition);outline:none;}
+textarea.field-input{resize:vertical;min-height:80px;}
+textarea.field-input:focus,input.field-input:focus,select.field-input:focus{border-color:var(--bleu);}
+[data-theme="dark"] textarea.field-input,[data-theme="dark"] input.field-input,[data-theme="dark"] select.field-input{background:#0e1220;}
+.priority-row{display:flex;gap:.5rem;}
+.priority-btn{flex:1;padding:.4rem;border-radius:8px;border:2px solid var(--border);background:var(--bg);cursor:pointer;font-size:.72rem;font-weight:700;transition:all var(--transition);text-align:center;}
+.priority-btn.active-low{border-color:var(--vert);background:rgba(26,127,75,.1);color:var(--vert);}
+.priority-btn.active-med{border-color:var(--or);background:rgba(201,162,39,.1);color:#8a6900;}
+.priority-btn.active-high{border-color:var(--rouge);background:rgba(239,65,53,.1);color:var(--rouge);}
+.modal-footer{display:flex;gap:.75rem;margin-top:1.25rem;}
+.btn-cancel{flex:1;padding:.65rem;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--muted);font-size:.85rem;font-weight:600;cursor:pointer;transition:all var(--transition);}
+.btn-cancel:hover{border-color:var(--muted);}
+.btn-save{flex:2;padding:.65rem;border-radius:10px;border:none;background:var(--bleu);color:#fff;font-size:.85rem;font-weight:700;cursor:pointer;transition:all var(--transition);}
+.btn-save:hover{background:#00247a;}
+.btn-save.alarm-mode{background:var(--rouge);}
+.btn-save.alarm-mode:hover{background:#c0281e;}
+
+/* NOTIFICATION */
+.notif-banner{position:fixed;top:80px;right:1.5rem;z-index:999;display:flex;flex-direction:column;gap:.6rem;pointer-events:none;}
+.notif-card{background:var(--card);border-left:4px solid var(--rouge);border-radius:12px;padding:.85rem 1.1rem;box-shadow:0 8px 32px rgba(0,0,0,.25);min-width:280px;max-width:340px;animation:slideInRight .4s ease;pointer-events:auto;border:1px solid var(--border);position:relative;}
+.notif-card.notif-note{border-left-color:var(--vert);}
+.notif-title{font-size:.82rem;font-weight:700;margin-bottom:.2rem;}
+.notif-body{font-size:.75rem;color:var(--muted);}
+.notif-close{position:absolute;top:8px;right:10px;background:none;border:none;cursor:pointer;color:var(--muted);font-size:.9rem;}
+
+/* TOAST */
+.toast{position:fixed;bottom:2rem;left:50%;transform:translateX(-50%) translateY(60px);background:#1a1a2e;color:#fff;padding:.75rem 1.5rem;border-radius:50px;font-size:.85rem;box-shadow:0 4px 20px rgba(0,0,0,.35);transition:transform .35s cubic-bezier(.4,0,.2,1),opacity .35s;opacity:0;z-index:9999;white-space:nowrap;}
+.toast.show{transform:translateX(-50%) translateY(0);opacity:1;}
+
+footer{text-align:center;padding:2rem 1rem;font-size:.73rem;color:var(--muted);border-top:1px solid var(--border);}
+footer strong{color:var(--bleu);}
+[data-theme="dark"] footer strong{color:#7fa8ff;}
+footer a{color:var(--bleu);text-decoration:none;}
+[data-theme="dark"] footer a{color:#7fa8ff;}
+
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideDown{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@keyframes slideInRight{from{opacity:0;transform:translateX(30px)}to{opacity:1;transform:translateX(0)}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <div class="flag"><span class="f-bl"></span><span class="f-wh"></span><span class="f-rd"></span></div>
+    <div class="header-title">
+      <h1>Calendrier Administratif IA</h1>
+      <p>République Française — Agent de l'État</p>
+    </div>
+  </div>
+  <span class="motto">Liberté · Égalité · Fraternité</span>
+  <div class="header-right">
+    <button class="theme-toggle" onclick="toggleTheme()">
+      <span class="toggle-icon" id="themeIcon">🌙</span>
+      <span id="themeLabel">Nuit</span>
+    </button>
+  </div>
+</header>
+<div class="tricolor-bar"></div>
+
+<main>
+  <div style="display:flex;flex-direction:column;gap:2rem;">
+
+    <!-- Services -->
+    <div class="card">
+      <div class="section-title">🔗 Accès aux services — 1 clic</div>
+      <div class="services-grid">
+        <a class="service-btn" href="https://ensap.gouv.fr/web/accueilnonconnecte" target="_blank" rel="noopener">
+          <span class="svc-icon">💰</span><span class="svc-label">Fiche de paie</span><span class="svc-sub">ENSAP · gouv.fr</span><span class="svc-arrow">↗</span>
+        </a>
+        <a class="service-btn" href="https://externet.ac-creteil.fr/tipi/absences" target="_blank" rel="noopener">
+          <span class="svc-icon">🏖️</span><span class="svc-label">Congés</span><span class="svc-sub">TIPI · ac-créteil</span><span class="svc-arrow">↗</span>
+        </a>
+        <a class="service-btn" href="https://messagerie.education.gouv.fr" target="_blank" rel="noopener">
+          <span class="svc-icon">✉️</span><span class="svc-label">Boîte mail</span><span class="svc-sub">Messagerie Éducation</span><span class="svc-arrow">↗</span>
+        </a>
+        <a class="service-btn" href="https://www.impots.gouv.fr/accueil" target="_blank" rel="noopener">
+          <span class="svc-icon">🏛️</span><span class="svc-label">Impôts</span><span class="svc-sub">DGFiP · impots.gouv.fr</span><span class="svc-arrow">↗</span>
+        </a>
+        <a class="service-btn" href="https://www.service-public.fr" target="_blank" rel="noopener">
+          <span class="svc-icon">🇫🇷</span><span class="svc-label">Service-public</span><span class="svc-sub">service-public.fr</span><span class="svc-arrow">↗</span>
+        </a>
+        <a class="service-btn" href="https://www.mgen.fr" target="_blank" rel="noopener">
+          <span class="svc-icon">🏥</span><span class="svc-label">Mutuelle MGEN</span><span class="svc-sub">mgen.fr</span><span class="svc-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Prochaines échéances avec filtres -->
+    <div class="card">
+      <div class="section-title">📅 Prochaines échéances</div>
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-tab active" onclick="filterUpcoming('all',this)">Tout</button>
+        <button class="filter-tab" onclick="filterUpcoming('paie',this)">💰 Salaire</button>
+        <button class="filter-tab" onclick="filterUpcoming('ferie',this)">🎌 Fériés</button>
+        <button class="filter-tab" onclick="filterUpcoming('dgfip',this)">🏛️ DGFIP</button>
+        <button class="filter-tab" onclick="filterUpcoming('caf',this)">👨‍👩‍👧‍👦 CAF</button>
+        <button class="filter-tab" onclick="filterUpcoming('note',this)">📝 Notes</button>
+        <button class="filter-tab" onclick="filterUpcoming('alarm',this)">🔔 Alarmes</button>
+      </div>
+      <div class="upcoming-list" id="upcomingList"></div>
+    </div>
+
+  </div>
+
+  <!-- Calendrier -->
+  <div class="card">
+    <div class="section-title">🗓️ Calendrier interactif</div>
+    <div class="calendar-header">
+      <button class="cal-nav" onclick="prevMonth()">‹</button>
+      <div style="display:flex;flex-direction:column;align-items:center;">
+        <div class="cal-month-year" id="calTitle"></div>
+        <button class="cal-today-btn" onclick="goToday()">Aujourd'hui</button>
+      </div>
+      <button class="cal-nav" onclick="nextMonth()">›</button>
+    </div>
+    <div class="cal-grid" id="calGrid"></div>
+
+    <div class="day-detail" id="dayDetail">
+      <div class="dd-header">
+        <div class="dd-date" id="ddDate"></div>
+        <button class="dd-add-btn" onclick="openModal()">＋ Ajouter</button>
+      </div>
+      <div class="dd-events" id="ddEvents"></div>
+    </div>
+
+    <div class="legend">
+      <div class="legend-item"><div class="legend-dot" style="background:var(--bleu)"></div> Aujourd'hui</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--rouge)"></div> Férié</div>
+      <div class="legend-item"><div class="legend-dot" style="background:var(--or)"></div> Virement DDFIP</div>
+      <div class="legend-item"><div class="legend-dot" style="background:#6d28d9"></div> CAF</div>
+      <div class="legend-item"><div class="legend-ring" style="border-color:var(--vert)"></div> Note</div>
+      <div class="legend-item"><div class="legend-ring" style="border-color:var(--rouge)"></div> Alarme</div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>🏛️ <strong>République Française</strong> — Calendrier Administratif Intelligence Artificielle</p>
+  <p style="margin-top:4px;">Dates de virement indicatives · DDFIP · <a href="https://github.com/friky94/calendrier-admin" target="_blank">GitHub</a> · © 2025-2026</p>
+</footer>
+
+<!-- MODAL -->
+<div class="modal-backdrop" id="modalBackdrop" onclick="closeModalBackdrop(event)">
+  <div class="modal">
+    <div class="modal-title" id="modalTitle">📝 Nouvelle entrée</div>
+    <div class="modal-date-label" id="modalDateLabel"></div>
+    <div class="modal-tabs">
+      <button class="m-tab active" id="tabNote" onclick="switchTab('note')">📝 Note</button>
+      <button class="m-tab tab-alarm" id="tabAlarm" onclick="switchTab('alarm')">🔔 Alarme</button>
+    </div>
+    <div class="tab-panel active" id="panelNote">
+      <div><label class="field-label">Titre de la note</label><input class="field-input" id="noteTitle" type="text" placeholder="Ex : Réunion RH, Dépôt dossier…"></div>
+      <div><label class="field-label">Contenu</label><textarea class="field-input" id="noteContent" placeholder="Vos détails, informations…"></textarea></div>
+      <div><label class="field-label">Priorité</label><div class="priority-row"><button class="priority-btn" id="p-low" onclick="setPriority('low')">🟢 Faible</button><button class="priority-btn active-med" id="p-med" onclick="setPriority('med')">🟡 Normale</button><button class="priority-btn" id="p-high" onclick="setPriority('high')">🔴 Urgente</button></div></div>
+    </div>
+    <div class="tab-panel" id="panelAlarm">
+      <div><label class="field-label">Titre du rappel</label><input class="field-input" id="alarmTitle" type="text" placeholder="Ex : Envoyer congé, Vérifier fiche de paie…"></div>
+      <div><label class="field-label">Heure du rappel</label><input class="field-input" id="alarmTime" type="time" value="09:00"></div>
+      <div><label class="field-label">Récurrence</label><select class="field-input" id="alarmRepeat"><option value="none">Une seule fois</option><option value="weekly">Chaque semaine</option><option value="monthly">Chaque mois</option></select></div>
+      <div><label class="field-label">Message du rappel</label><textarea class="field-input" id="alarmMessage" placeholder="Message qui s'affichera lors du rappel…" style="min-height:60px;"></textarea></div>
+    </div>
+    <div class="modal-footer">
+      <button class="btn-cancel" onclick="closeModal()">Annuler</button>
+      <button class="btn-save" id="btnSave" onclick="saveEntry()">💾 Enregistrer</button>
+    </div>
+  </div>
+</div>
+
+<div class="notif-banner" id="notifBanner"></div>
+<div class="toast" id="toast"></div>
+
+<!-- ═══ DONNÉES MÉTIER ÉTENDUES ═══ -->
+<script src="data-metier.js"></script>
+
+<script>
+// ══ THEME ══
+let isDark = localStorage.getItem('caladmin-theme')==='dark';
+if(isDark) document.documentElement.setAttribute('data-theme','dark');
+function applyTheme(){
+  document.documentElement.setAttribute('data-theme',isDark?'dark':'');
+  document.getElementById('themeIcon').textContent=isDark?'☀️':'🌙';
+  document.getElementById('themeLabel').textContent=isDark?'Jour':'Nuit';
+  localStorage.setItem('caladmin-theme',isDark?'dark':'light');
+}
+function toggleTheme(){isDark=!isDark;applyTheme();}
+applyTheme();
+
+// ══ TOAST ══
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2800);}
+
+// ══ STORAGE ══
+function loadData(){try{return JSON.parse(localStorage.getItem('calData')||'{}');}catch{return {};}}
+function saveData(d){try{localStorage.setItem('calData',JSON.stringify(d));}catch{}}
+let calData = loadData();
+function getDayData(key){
+  if(!calData[key]) calData[key]={notes:[],alarms:[]};
+  if(!calData[key].notes) calData[key].notes=[];
+  if(!calData[key].alarms) calData[key].alarms=[];
+  return calData[key];
+}
+
+// ══ JOURS FERIES ══
+function getJoursFeries(year){
+  const f={},fmt2=d=>d.toISOString().slice(0,10);
+  const add=(d,l)=>{f[fmt2(d)]=l;};
+  add(new Date(year,0,1),"Jour de l'An");add(new Date(year,4,1),"Fête du Travail");
+  add(new Date(year,4,8),"Victoire 1945");add(new Date(year,6,14),"Fête Nationale");
+  add(new Date(year,7,15),"Assomption");add(new Date(year,10,1),"Toussaint");
+  add(new Date(year,10,11),"Armistice");add(new Date(year,11,25),"Noël");
+  const a=year%19,b=Math.floor(year/100),c=year%100,d_=Math.floor(b/4),e_=b%4,
+    ff=Math.floor((b+8)/25),g=Math.floor((b-ff+1)/3),h=(19*a+b-d_-g+15)%30,
+    i=Math.floor(c/4),k=c%4,l=(32+2*e_+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),
+    mo=Math.floor((h+l-7*m+114)/31)-1,dy=((h+l-7*m+114)%31)+1;
+  const easter=new Date(year,mo,dy);
+  const plus=(d,n)=>{const x=new Date(d);x.setDate(x.getDate()+n);return x;};
+  add(plus(easter,1),"Lundi de Pâques");add(plus(easter,39),"Ascension");add(plus(easter,50),"Lundi de Pentecôte");
+  return f;
+}
+function dernierJeudi(year,month){
+  const last=new Date(year,month+1,0);const dow=last.getDay();
+  const diff=dow>=4?dow-4:dow+3;const d=new Date(year,month+1,0);d.setDate(d.getDate()-diff);return d;
+}
+
+// ══ DONNÉES MÉTIER ══
+function getMetierForDate(key){
+  if(typeof CalAdminData==='undefined') return [];
+  return CalAdminData.getAllEcheances().filter(e=>e.date===key);
+}
+
+// ══ CALENDRIER ══
+const today=new Date();today.setHours(0,0,0,0);
+let calYear=today.getFullYear(),calMonth=today.getMonth(),selKey=null;
+const MONTHS_FR=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+const DAYS_LONG=["Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi","Dimanche"];
+const DAYS_SHORT=["Lun","Mar","Mer","Jeu","Ven","Sam","Dim"];
+const fmt=d=>d.toISOString().slice(0,10);
+const PRIORITY_COLORS={low:'var(--vert)',med:'var(--or)',high:'var(--rouge)'};
+const PRIORITY_LABELS={low:'🟢 Faible',med:'🟡 Normale',high:'🔴 Urgente'};
+
+function renderCal(){
+  const feeries=getJoursFeries(calYear);
+  const paieKey=fmt(dernierJeudi(calYear,calMonth));
+  const todayKey=fmt(today);
+  document.getElementById('calTitle').textContent=`${MONTHS_FR[calMonth]} ${calYear}`;
+  const grid=document.getElementById('calGrid');grid.innerHTML='';
+  DAYS_SHORT.forEach(d=>{const el=document.createElement('div');el.className='cal-dow';el.textContent=d;grid.appendChild(el);});
+  let startDow=new Date(calYear,calMonth,1).getDay();startDow=startDow===0?6:startDow-1;
+  for(let i=0;i<startDow;i++){const el=document.createElement('div');el.className='cal-day empty';grid.appendChild(el);}
+  const dim=new Date(calYear,calMonth+1,0).getDate();
+  for(let d=1;d<=dim;d++){
+    const date=new Date(calYear,calMonth,d);const key=fmt(date),dow=date.getDay();
+    const isWeekend=dow===0||dow===6,isFerie=!!feeries[key],isPaie=key===paieKey,isToday=key===todayKey;
+    const dd=getDayData(key);const hasNote=dd.notes.length>0,hasAlarm=dd.alarms.length>0;
+    const metier=getMetierForDate(key);
+    const hasDgfip=metier.some(e=>e.category==='dgfip');
+    const hasCaf=metier.some(e=>e.category==='caf');
+    const el=document.createElement('div');
+    let cls='cal-day';
+    if(isToday) cls+=' today';
+    else if(isPaie&&!isFerie) cls+=' paie';
+    else if(isFerie) cls+=' ferie';
+    else if(hasDgfip) cls+=' has-dgfip';
+    else if(hasCaf) cls+=' has-caf';
+    else if(isWeekend) cls+=' weekend';
+    if(selKey===key) cls+=' sel';
+    if(hasNote&&hasAlarm) cls+=' has-note has-alarm';
+    else if(hasNote) cls+=' has-note';
+    else if(hasAlarm) cls+=' has-alarm';
+    el.className=cls;el.textContent=d;
+    const dots=document.createElement('div');dots.className='day-dots';
+    if(isFerie){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='var(--rouge)';dots.appendChild(dot);}
+    if(isPaie){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='var(--or)';dots.appendChild(dot);}
+    if(hasDgfip){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='#ef4444';dots.appendChild(dot);}
+    if(hasCaf){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='#8b5cf6';dots.appendChild(dot);}
+    if(hasNote){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='var(--vert)';dots.appendChild(dot);}
+    if(hasAlarm){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='var(--rouge)';dots.appendChild(dot);}
+    if(isToday&&!isFerie&&!isPaie){const dot=document.createElement('div');dot.className='day-dot';dot.style.background='rgba(255,255,255,.7)';dots.appendChild(dot);}
+    if(dots.children.length) el.appendChild(dots);
+    el.addEventListener('click',()=>onDay(key,date,{isToday,isFerie,isPaie,feeries,paieKey}));
+    grid.appendChild(el);
+  }
+}
+
+function onDay(key,date,info){
+  const panel=document.getElementById('dayDetail');
+  if(selKey===key){selKey=null;panel.classList.remove('visible');renderCal();return;}
+  selKey=key;renderCal();
+  const dow=date.getDay(),dowIdx=dow===0?6:dow-1;
+  document.getElementById('ddDate').textContent=`${DAYS_LONG[dowIdx]} ${date.getDate()} ${MONTHS_FR[date.getMonth()]} ${date.getFullYear()}`;
+  renderDayEvents(key,info);panel.classList.add('visible');
+}
+
+function renderDayEvents(key,info){
+  if(!info&&selKey===key){
+    const date=new Date(key);const feeries=getJoursFeries(date.getFullYear());
+    const paieKey=fmt(dernierJeudi(date.getFullYear(),date.getMonth()));const todayKey=fmt(today);
+    info={isToday:key===todayKey,isFerie:!!feeries[key],isPaie:key===paieKey,feeries,paieKey};
+  }
+  const ev=document.getElementById('ddEvents');ev.innerHTML='';let has=false;
+  if(info.isToday){ev.innerHTML+=`<div class="dd-event ev-today">📍 Aujourd'hui</div>`;has=true;}
+  if(info.isFerie){ev.innerHTML+=`<div class="dd-event ev-ferie">🎌 ${info.feeries[key]}</div>`;has=true;}
+  if(info.isPaie){ev.innerHTML+=`<div class="dd-event ev-paie">💳 Virement salaire — DDFIP<br><small style="opacity:.8;font-size:.72rem;">Dernier jeudi du mois</small></div>`;has=true;}
+
+  // Données métier
+  const metier=getMetierForDate(key);
+  const catIcons={dgfip:'🏛️',caf:'👨‍👩‍👧‍👦',cpam:'🏥',retraite:'🧓',carriere:'📈',paie:'💰',ferie:'🎌'};
+  const catClasses={dgfip:'ev-dgfip',caf:'ev-caf',cpam:'ev-cpam',retraite:'ev-retraite',carriere:'ev-carriere'};
+  metier.forEach(e=>{
+    if(e.category==='ferie'||e.category==='paie') return;
+    const cls=catClasses[e.category]||'ev-dgfip';
+    const icon=catIcons[e.category]||'📋';
+    ev.innerHTML+=`<div class="dd-event ${cls}">${icon} ${escHtml(e.label)}</div>`;has=true;
+  });
+
+  const dd=getDayData(key);
+  dd.notes.forEach((note,i)=>{
+    const pColor=PRIORITY_COLORS[note.priority||'med'];
+    ev.innerHTML+=`<div class="dd-event ev-note"><div class="ev-row"><span>📝</span><div style="flex:1"><div style="font-weight:700;font-size:.82rem;">${escHtml(note.title)}</div>${note.content?`<div style="font-size:.74rem;margin-top:2px;opacity:.85;">${escHtml(note.content)}</div>`:''}<span style="font-size:.68rem;background:${pColor};color:#fff;padding:2px 7px;border-radius:10px;display:inline-block;margin-top:4px;">${PRIORITY_LABELS[note.priority||'med']}</span></div></div><div class="ev-actions"><button class="ev-action-btn btn-delete" onclick="deleteNote('${key}',${i})">🗑 Supprimer</button></div></div>`;has=true;
+  });
+  dd.alarms.forEach((alarm,i)=>{
+    const repeatLabel={none:'',weekly:' · Hebdo',monthly:' · Mensuel'}[alarm.repeat||'none'];
+    ev.innerHTML+=`<div class="dd-event ev-alarm"><div class="ev-row"><span>🔔</span><div style="flex:1"><div style="font-weight:700;font-size:.82rem;">${escHtml(alarm.title)}</div><div style="font-size:.74rem;margin-top:2px;opacity:.85;">⏰ ${alarm.time}${repeatLabel}</div>${alarm.message?`<div style="font-size:.72rem;margin-top:3px;opacity:.75;">${escHtml(alarm.message)}</div>`:''}</div></div><div class="ev-actions"><button class="ev-action-btn btn-delete" onclick="deleteAlarm('${key}',${i})">🗑 Supprimer</button></div></div>`;has=true;
+  });
+  if(!has) ev.innerHTML=`<div class="dd-empty">Aucun événement. Cliquez "＋ Ajouter" pour créer une note ou une alarme.</div>`;
+}
+
+function deleteNote(key,i){getDayData(key).notes.splice(i,1);saveData(calData);renderCal();renderDayEvents(key);renderUpcoming();showToast('🗑 Note supprimée');}
+function deleteAlarm(key,i){getDayData(key).alarms.splice(i,1);saveData(calData);renderCal();renderDayEvents(key);renderUpcoming();showToast('🗑 Alarme supprimée');}
+function escHtml(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+function prevMonth(){calMonth--;if(calMonth<0){calMonth=11;calYear--;}selKey=null;document.getElementById('dayDetail').classList.remove('visible');renderCal();}
+function nextMonth(){calMonth++;if(calMonth>11){calMonth=0;calYear++;}selKey=null;document.getElementById('dayDetail').classList.remove('visible');renderCal();}
+function goToday(){
+  calYear=today.getFullYear();calMonth=today.getMonth();const key=fmt(today);selKey=key;renderCal();
+  const feeries=getJoursFeries(calYear),paieKey=fmt(dernierJeudi(calYear,calMonth));
+  const dow=today.getDay(),dowIdx=dow===0?6:dow-1;
+  document.getElementById('ddDate').textContent=`${DAYS_LONG[dowIdx]} ${today.getDate()} ${MONTHS_FR[today.getMonth()]} ${today.getFullYear()}`;
+  renderDayEvents(key,{isToday:true,isFerie:!!feeries[key],isPaie:key===paieKey,feeries,paieKey});
+  document.getElementById('dayDetail').classList.add('visible');
+}
+
+// ══ MODAL ══
+let currentTab='note',currentPriority='med';
+function openModal(){
+  if(!selKey)return;
+  document.getElementById('modalTitle').textContent='📝 Nouvelle entrée';
+  document.getElementById('modalDateLabel').textContent=document.getElementById('ddDate').textContent;
+  document.getElementById('noteTitle').value='';document.getElementById('noteContent').value='';
+  document.getElementById('alarmTitle').value='';document.getElementById('alarmTime').value='09:00';
+  document.getElementById('alarmRepeat').value='none';document.getElementById('alarmMessage').value='';
+  switchTab('note');setPriority('med');document.getElementById('modalBackdrop').classList.add('open');
+}
+function closeModal(){document.getElementById('modalBackdrop').classList.remove('open');}
+function closeModalBackdrop(e){if(e.target===document.getElementById('modalBackdrop'))closeModal();}
+function switchTab(tab){
+  currentTab=tab;
+  document.getElementById('tabNote').classList.toggle('active',tab==='note');
+  document.getElementById('tabAlarm').classList.toggle('active',tab==='alarm');
+  document.getElementById('panelNote').classList.toggle('active',tab==='note');
+  document.getElementById('panelAlarm').classList.toggle('active',tab==='alarm');
+  const btn=document.getElementById('btnSave');btn.classList.toggle('alarm-mode',tab==='alarm');
+  btn.textContent=tab==='alarm'?'🔔 Enregistrer le rappel':'💾 Enregistrer la note';
+}
+function setPriority(p){currentPriority=p;['low','med','high'].forEach(x=>{document.getElementById('p-'+x).className='priority-btn'+(p===x?' active-'+x:'');});}
+function saveEntry(){
+  if(!selKey)return;
+  if(currentTab==='note'){
+    const title=document.getElementById('noteTitle').value.trim();
+    if(!title){showToast('⚠️ Veuillez saisir un titre');return;}
+    getDayData(selKey).notes.push({title,content:document.getElementById('noteContent').value.trim(),priority:currentPriority,created:new Date().toISOString()});
+    showToast('✅ Note ajoutée avec succès');
+  } else {
+    const title=document.getElementById('alarmTitle').value.trim();
+    if(!title){showToast('⚠️ Veuillez saisir un titre');return;}
+    getDayData(selKey).alarms.push({title,time:document.getElementById('alarmTime').value,repeat:document.getElementById('alarmRepeat').value,message:document.getElementById('alarmMessage').value.trim(),created:new Date().toISOString()});
+    requestNotificationPermission();showToast('🔔 Rappel enregistré avec succès');
+  }
+  saveData(calData);closeModal();renderCal();renderDayEvents(selKey);renderUpcoming();
+}
+
+// ══ NOTIFICATIONS ══
+function requestNotificationPermission(){if('Notification' in window&&Notification.permission==='default')Notification.requestPermission();}
+function fireNotification(title,body,isAlarm){
+  const banner=document.getElementById('notifBanner');const card=document.createElement('div');
+  card.className='notif-card'+(isAlarm?'':' notif-note');
+  card.innerHTML=`<button class="notif-close" onclick="this.parentElement.remove()">✕</button><div class="notif-title">${isAlarm?'🔔':'📝'} ${escHtml(title)}</div><div class="notif-body">${escHtml(body)}</div>`;
+  banner.appendChild(card);setTimeout(()=>{if(card.parentElement)card.remove();},8000);
+  if('Notification' in window&&Notification.permission==='granted')new Notification((isAlarm?'🔔 Rappel : ':'📝 Note : ')+title,{body});
+}
+function checkAlarms(){
+  const now=new Date();const todayKey2=fmt(now);
+  const hhmm=now.getHours().toString().padStart(2,'0')+':'+now.getMinutes().toString().padStart(2,'0');
+  const dd=getDayData(todayKey2);
+  dd.alarms.forEach(alarm=>{if(alarm.time===hhmm)fireNotification(alarm.title,alarm.message||'Rappel du calendrier administratif',true);});
+}
+setInterval(checkAlarms,60000);setTimeout(checkAlarms,2000);
+
+// ══ UPCOMING ══
+let currentFilter='all';
+function filterUpcoming(filter,btn){
+  currentFilter=filter;
+  document.querySelectorAll('.filter-tab').forEach(t=>t.classList.remove('active'));
+  if(btn) btn.classList.add('active');
+  renderUpcoming();
+}
+function renderUpcoming(){
+  const list=document.getElementById('upcomingList');list.innerHTML='';
+  const items=[],now=new Date();now.setHours(0,0,0,0);
+  for(let m=0;m<=4;m++){
+    const rawM=now.getMonth()+m;const y=now.getFullYear()+Math.floor(rawM/12),mo=rawM%12;
+    const feeries=getJoursFeries(y);
+    Object.entries(feeries).forEach(([key,label])=>{const d=new Date(key);if(d>=now)items.push({date:d,label,type:'ferie'});});
+    const paie=dernierJeudi(y,mo);
+    if(paie>=now)items.push({date:paie,label:'Virement salaire',sub:'Paiement DDFIP · dernier jeudi',type:'paie'});
+  }
+  // Données métier
+  if(typeof CalAdminData!=='undefined'){
+    CalAdminData.getUpcoming(30).forEach(e=>{
+      if(e.category==='ferie'||e.category==='paie') return;
+      const d=new Date(e.date);if(d>=now)items.push({date:d,label:e.label,sub:e.category.toUpperCase(),type:e.category});
+    });
+  }
+  // Notes & alarmes utilisateur
+  Object.entries(calData).forEach(([key,dd])=>{
+    const d=new Date(key);if(d<now)return;
+    (dd.notes||[]).forEach(n=>items.push({date:d,label:n.title,sub:'Note · '+PRIORITY_LABELS[n.priority||'med'],type:'note'}));
+    (dd.alarms||[]).forEach(a=>items.push({date:d,label:a.title,sub:'Alarme · '+a.time,type:'alarm'}));
+  });
+  items.sort((a,b)=>a.date-b.date);
+  const seen=new Set();let count=0;
+  const tagLabels={paie:'SALAIRE',ferie:'FÉRIÉ',note:'NOTE',alarm:'ALARME',dgfip:'DGFIP',caf:'CAF',cpam:'CPAM',retraite:'RETRAITE',carriere:'CARRIÈRE'};
+  for(const item of items){
+    if(currentFilter!=='all'&&item.type!==currentFilter) continue;
+    const k=item.date.toISOString().slice(0,10)+item.type+item.label;
+    if(seen.has(k))continue;seen.add(k);if(count++>=10)break;
+    const day=item.date.getDate().toString().padStart(2,'0');
+    const month=MONTHS_FR[item.date.getMonth()].slice(0,3).toUpperCase();
+    const el=document.createElement('div');el.className='upcoming-item';
+    el.innerHTML=`<div class="upcoming-date-box type-${item.type}"><span class="ud-day">${day}</span><span class="ud-month">${month}</span></div><div class="upcoming-info"><div class="upcoming-title">${escHtml(item.label)}</div><div class="upcoming-sub">${escHtml(item.sub||'')}</div></div><span class="upcoming-tag tag-${item.type}">${tagLabels[item.type]||item.type.toUpperCase()}</span>`;
+    list.appendChild(el);
+  }
+  if(count===0) list.innerHTML='<div style="text-align:center;color:var(--muted);font-size:.85rem;padding:1rem;">Aucune échéance à venir dans cette catégorie.</div>';
+}
+
+renderCal();renderUpcoming();requestNotificationPermission();
+</script>
+
+<!-- ═══ ONBOARDING ═══ -->
+<script src="onboarding.js"></script>
+
+<!-- ═══ PWA ═══ -->
+<script>
+if('serviceWorker' in navigator && location.hostname!=='www.claudeusercontent.com'){
+  window.addEventListener('load',()=>{
+    navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(r=>{console.log('[PWA] SW OK:',r.scope);setInterval(()=>r.update(),3600000);}).catch(e=>console.warn('[PWA] SW non disponible:',e.message));
+  });
+}
+let _deferredPrompt=null;
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();_deferredPrompt=e;
+  if(localStorage.getItem('pwa-banner-off')){const d=new Date(localStorage.getItem('pwa-banner-off'));if(new Date()-d<864e5)return;}
+  const b=document.createElement('div');b.id='pwa-banner';
+  b.innerHTML=`<div style="position:fixed;bottom:0;left:0;right:0;background:var(--bleu);color:#fff;padding:14px 20px;display:flex;align-items:center;gap:14px;z-index:10000;box-shadow:0 -4px 20px rgba(0,0,0,.4);font-family:inherit;"><div style="font-size:1.8rem;">📱</div><div style="flex:1"><div style="font-weight:700;font-size:.9rem;">Installer l'application</div><div style="font-size:.78rem;opacity:.8;">Accédez au calendrier depuis votre écran d'accueil, même hors ligne.</div></div><button id="pwa-install" style="background:#ffd700;color:#003189;border:none;padding:10px 18px;border-radius:8px;font-weight:700;font-size:.85rem;cursor:pointer;white-space:nowrap;">Installer</button><button id="pwa-close" style="background:none;border:none;color:rgba(255,255,255,.5);font-size:1.3rem;cursor:pointer;padding:4px 8px;">✕</button></div>`;
+  document.body.appendChild(b);
+  document.getElementById('pwa-install').onclick=async()=>{if(!_deferredPrompt)return;_deferredPrompt.prompt();await _deferredPrompt.userChoice;_deferredPrompt=null;b.remove();};
+  document.getElementById('pwa-close').onclick=()=>{localStorage.setItem('pwa-banner-off',new Date().toISOString());b.remove();};
+});
+window.addEventListener('appinstalled',()=>{_deferredPrompt=null;const b=document.getElementById('pwa-banner');if(b)b.remove();});
+</script>
+</body>
+</html>

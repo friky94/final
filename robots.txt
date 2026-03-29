@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://friky94.github.io/calendrier-admin/sitemap.xml

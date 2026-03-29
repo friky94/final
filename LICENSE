@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Calendrier Administratif IA 2026 — Dates DGFIP, Paies, Échéances Fonction Publique</title>
+  <meta name="description" content="Calendrier gratuit pour les agents de la fonction publique. Dates DGFIP 2026, jours de paie, fériés, CAF, CPAM, concours. Installable sur mobile, fonctionne hors ligne.">
+  <meta name="keywords" content="calendrier fonction publique 2026, dates paie fonctionnaires, DGFIP 2026, échéances administratives, agent état, calendrier administratif, dates CAF 2026">
+  <meta name="author" content="Calendrier Administratif IA">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://friky94.github.io/calendrier-admin/">
+  <meta http-equiv="content-language" content="fr">
+  <meta property="og:title" content="Calendrier Administratif IA — Fonction Publique 2026">
+  <meta property="og:description" content="Toutes vos échéances en un seul calendrier : DGFIP, paies, fériés, CAF, CPAM. Gratuit et installable sur mobile.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://friky94.github.io/calendrier-admin/">
+  <meta property="og:image" content="https://friky94.github.io/calendrier-admin/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Calendrier Administratif IA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Calendrier Administratif IA — Fonction Publique 2026">
+  <meta name="twitter:description" content="Dates DGFIP, paies, fériés, CAF, CPAM. Gratuit et installable sur mobile.">
+  <meta name="twitter:image" content="https://friky94.github.io/calendrier-admin/og-image.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#1b263b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CalAdmin">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org","@type":"WebApplication","name":"Calendrier Administratif IA",
+    "description":"Calendrier intelligent pour les agents de la fonction publique française. Dates DGFIP 2026, paies, fériés, CAF, CPAM, concours.",
+    "url":"https://friky94.github.io/calendrier-admin/","applicationCategory":"ProductivityApplication",
+    "operatingSystem":"Web, Android, iOS","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+    "inLanguage":"fr-FR","isAccessibleForFree":true
+  }
+  </script>
+  <style>
+    :root{--bg:#0d1b2a;--card:#1b263b;--gold:#ffd700;--gold2:#ffed4a;--t:#e0e0e0;--tm:#94a3b8;--blue:#3b82f6;--brd:rgba(255,255,255,.08)}
+    *{margin:0;padding:0;box-sizing:border-box}
+    body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;background:var(--bg);color:var(--t);line-height:1.6;overflow-x:hidden}
+    a{text-decoration:none;color:inherit}
+
+    nav{position:fixed;top:0;width:100%;background:rgba(13,27,42,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--brd);z-index:100;padding:0 2rem}
+    .ni{max-width:1100px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;height:64px}
+    .nb{display:flex;align-items:center;gap:10px;font-weight:700;font-size:1.05rem;color:#fff}.nb em{color:var(--gold);font-style:normal}
+    .nl{display:flex;gap:2rem;align-items:center}.nl a{color:var(--tm);font-size:.9rem;transition:color .2s}.nl a:hover{color:#fff}
+
+    .btn{background:var(--gold);color:var(--bg);border:none;padding:10px 22px;border-radius:8px;font-weight:700;font-size:.9rem;cursor:pointer;display:inline-block;transition:all .2s}
+    .btn:hover{background:var(--gold2);transform:translateY(-1px)}
+    .btn2{background:0 0;color:#fff;border:1px solid rgba(255,255,255,.2);padding:10px 22px;border-radius:8px;font-weight:600;font-size:.9rem;cursor:pointer;transition:all .2s}
+    .btn2:hover{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.35)}
+
+    .hero{padding:140px 2rem 80px;text-align:center;max-width:800px;margin:0 auto}
+    .badge{display:inline-block;background:rgba(59,130,246,.15);color:var(--blue);padding:6px 16px;border-radius:20px;font-size:.82rem;font-weight:600;margin-bottom:1.5rem;border:1px solid rgba(59,130,246,.25)}
+    .hero h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;line-height:1.15;margin-bottom:1.2rem;color:#fff}
+    .hero h1 b{color:var(--gold);font-weight:800}
+    .hero p{font-size:1.15rem;color:var(--tm);max-width:600px;margin:0 auto 2rem}
+    .hb{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+    .hs{display:flex;justify-content:center;gap:3rem;margin-top:3rem;flex-wrap:wrap}
+    .sn{font-size:1.8rem;font-weight:800;color:var(--gold)}.sl{font-size:.82rem;color:var(--tm);margin-top:2px}
+
+    .sec{padding:80px 2rem;max-width:1100px;margin:0 auto}
+    .st{text-align:center;margin-bottom:3rem}.st h2{font-size:2rem;font-weight:700;color:#fff;margin-bottom:.5rem}.st p{color:var(--tm);font-size:1.05rem}
+    .fg{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+    .fc{background:var(--card);border:1px solid var(--brd);border-radius:14px;padding:28px 24px;transition:transform .2s,border-color .2s}
+    .fc:hover{transform:translateY(-3px);border-color:rgba(255,215,0,.2)}
+    .fi{font-size:2rem;margin-bottom:14px}.fc h3{font-size:1.05rem;font-weight:700;color:#fff;margin-bottom:8px}.fc p{font-size:.9rem;color:var(--tm);line-height:1.55}
+
+    .targets{background:var(--card);border-top:1px solid var(--brd);border-bottom:1px solid var(--brd);padding:80px 2rem}
+    .tg{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1100px;margin:0 auto}
+    .tc{background:rgba(255,255,255,.03);border:1px solid var(--brd);border-radius:12px;padding:22px 18px;text-align:center}
+    .tc .em{font-size:2.2rem;margin-bottom:10px}.tc h3{font-size:.95rem;font-weight:700;color:#fff;margin-bottom:6px}.tc p{font-size:.82rem;color:var(--tm)}
+
+    .ech{padding:80px 2rem;max-width:900px;margin:0 auto}
+    .ech-list{display:grid;gap:8px;margin-top:1.5rem}
+    .ech-item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--brd);border-radius:10px;padding:12px 18px;transition:border-color .2s}
+    .ech-item:hover{border-color:rgba(255,215,0,.2)}
+    .ech-dot{width:10px;height:10px;border-radius:50%;flex-shrink:0}
+    .ech-date{font-size:.82rem;color:var(--tm);min-width:90px;font-variant-numeric:tabular-nums}
+    .ech-label{font-size:.9rem;color:var(--t);flex:1}
+    .ech-cat{font-size:.72rem;padding:3px 8px;border-radius:6px;font-weight:600;flex-shrink:0}
+    .ech-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:1.5rem;justify-content:center}
+    .ech-tab{padding:7px 16px;border-radius:8px;font-size:.82rem;font-weight:600;cursor:pointer;border:1px solid var(--brd);background:0 0;color:var(--tm);transition:all .2s}
+    .ech-tab:hover,.ech-tab.active{background:rgba(255,215,0,.1);color:var(--gold);border-color:rgba(255,215,0,.3)}
+
+    .cta{text-align:center;padding:80px 2rem}
+    .cb{max-width:600px;margin:0 auto;background:linear-gradient(135deg,#1b263b,#0d1b2a);border:1px solid rgba(255,215,0,.2);border-radius:20px;padding:48px 40px}
+    .cb h2{font-size:1.8rem;font-weight:700;color:#fff;margin-bottom:1rem}.cb p{color:var(--tm);margin-bottom:2rem;font-size:1.05rem}
+
+    footer{border-top:1px solid var(--brd);padding:40px 2rem;text-align:center;color:var(--tm);font-size:.82rem}
+    footer a{color:var(--gold)}
+
+    @media(max-width:768px){.nl{display:none}.hero{padding:120px 1.5rem 60px}.hs{gap:1.5rem}.sec,.targets,.ech{padding:60px 1.5rem}.cb{padding:32px 24px}.ech-cat{display:none}}
+  </style>
+</head>
+<body>
+
+<nav><div class="ni">
+  <a href="#" class="nb">🏛️ Cal<em>Admin</em> IA</a>
+  <div class="nl">
+    <a href="#fonctionnalites">Fonctionnalités</a>
+    <a href="#echeances">Échéances 2026</a>
+    <a href="#pour-qui">Pour qui ?</a>
+    <a href="app.html" class="btn">Accéder au calendrier</a>
+  </div>
+</div></nav>
+
+<section class="hero">
+  <div class="badge">100% gratuit — Aucune inscription requise</div>
+  <h1>Le calendrier intelligent des<br><b>agents de la fonction publique</b></h1>
+  <p>Toutes vos échéances en un seul endroit : dates DGFIP, jours de paie, fériés, CAF, CPAM, concours. Installable sur votre téléphone.</p>
+  <div class="hb">
+    <a href="app.html" class="btn">Ouvrir le calendrier</a>
+    <a href="#fonctionnalites" class="btn2">Découvrir</a>
+  </div>
+  <div class="hs">
+    <div><div class="sn">80+</div><div class="sl">Échéances pré-remplies</div></div>
+    <div><div class="sn">7</div><div class="sl">Catégories (DGFIP, CAF...)</div></div>
+    <div><div class="sn">100%</div><div class="sl">Gratuit et hors ligne</div></div>
+  </div>
+</section>
+
+<section class="sec" id="fonctionnalites">
+  <div class="st">
+    <h2>Tout ce dont un agent a besoin</h2>
+    <p>Conçu spécifiquement pour les agents de l'État et de la fonction publique</p>
+  </div>
+  <div class="fg">
+    <div class="fc"><div class="fi">📅</div><h3>Dates DGFIP automatiques</h3><p>Toutes les échéances fiscales 2026 pré-remplies. Source CGT Finances Publiques. Plus jamais de date manquée.</p></div>
+    <div class="fc"><div class="fi">💰</div><h3>Calendrier des paies</h3><p>Visualisez d'un coup d'œil toutes vos dates de virement de salaire pour l'année 2026.</p></div>
+    <div class="fc"><div class="fi">🔔</div><h3>Alarmes intelligentes</h3><p>Programmez des rappels ponctuels, hebdomadaires ou mensuels. Ne ratez plus aucune échéance.</p></div>
+    <div class="fc"><div class="fi">📝</div><h3>Notes avec priorités</h3><p>Organisez vos tâches par priorité (faible, normal, urgent) et glissez-les pour les réordonner.</p></div>
+    <div class="fc"><div class="fi">📱</div><h3>Installable sur mobile</h3><p>Ajoutez le calendrier à votre écran d'accueil. Fonctionne comme une vraie application, même hors ligne.</p></div>
+    <div class="fc"><div class="fi">🎙️</div><h3>Saisie vocale</h3><p>Dictez vos notes et alarmes à la voix. Idéal en déplacement ou en réunion.</p></div>
+    <div class="fc"><div class="fi">👨‍👩‍👧‍👦</div><h3>Échéances CAF & CPAM</h3><p>Dates de versement CAF, déclarations trimestrielles, renouvellement carte vitale. Tout est intégré.</p></div>
+    <div class="fc"><div class="fi">📈</div><h3>Concours & mutations</h3><p>Calendrier des inscriptions concours internes, dates de mouvement, périodes de demande.</p></div>
+    <div class="fc"><div class="fi">🧓</div><h3>Retraite CNRACL</h3><p>Dates de versement des pensions CNRACL pour les agents territoriaux et hospitaliers.</p></div>
+  </div>
+</section>
+
+<section class="ech" id="echeances">
+  <div class="st">
+    <h2>Prochaines échéances 2026</h2>
+    <p>Un aperçu de ce qui vous attend — tout est déjà dans le calendrier</p>
+  </div>
+  <div class="ech-tabs">
+    <button class="ech-tab active" onclick="filterEch('all')">Tout</button>
+    <button class="ech-tab" onclick="filterEch('paie')">💰 Paies</button>
+    <button class="ech-tab" onclick="filterEch('dgfip')">🏛️ DGFIP</button>
+    <button class="ech-tab" onclick="filterEch('caf')">👨‍👩‍👧‍👦 CAF</button>
+    <button class="ech-tab" onclick="filterEch('ferie')">🎉 Fériés</button>
+    <button class="ech-tab" onclick="filterEch('carriere')">📈 Carrière</button>
+  </div>
+  <div class="ech-list" id="ech-list"></div>
+  <div style="text-align:center;margin-top:2rem">
+    <a href="app.html" class="btn">Voir tout dans le calendrier</a>
+  </div>
+</section>
+
+<section class="targets" id="pour-qui">
+  <div class="st">
+    <h2>Conçu pour vous</h2>
+    <p>Que vous soyez fonctionnaire d'État, territorial ou hospitalier</p>
+  </div>
+  <div class="tg">
+    <div class="tc"><div class="em">🏛️</div><h3>Fonction publique d'État</h3><p>DGFIP, Éducation nationale, ministères, préfectures</p></div>
+    <div class="tc"><div class="em">🏘️</div><h3>Fonction publique territoriale</h3><p>Mairies, départements, régions, intercommunalités</p></div>
+    <div class="tc"><div class="em">🏥</div><h3>Fonction publique hospitalière</h3><p>Hôpitaux, EHPAD, établissements médico-sociaux</p></div>
+    <div class="tc"><div class="em">📚</div><h3>Enseignants</h3><p>Professeurs, CPE, personnels de l'Éducation nationale</p></div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="cb">
+    <h2>Prêt à simplifier votre administration ?</h2>
+    <p>Aucune inscription, aucun paiement.<br>Ouvrez le calendrier et utilisez-le immédiatement.</p>
+    <a href="app.html" class="btn" style="font-size:1rem;padding:14px 32px">Accéder au calendrier gratuitement</a>
+  </div>
+</section>
+
+<footer>
+  <p>🏛️ République Française — Calendrier Administratif IA<br>
+  Projet open source · <a href="https://github.com/friky94/calendrier-admin" target="_blank">GitHub</a> · Données DGFIP 2026 · Source CGT Finances Publiques</p>
+  <p style="margin-top:12px;opacity:.6">Cet outil n'est pas un site officiel du gouvernement. Il est développé de manière indépendante.</p>
+</footer>
+
+<script>
+const echeances=[
+{d:'2026-04-06',l:'Lundi de Pâques',c:'ferie',cl:'#f59e0b'},
+{d:'2026-04-06',l:'CAF — Versement prestations (mars)',c:'caf',cl:'#8b5cf6'},
+{d:'2026-04-15',l:'DGFIP — Acompte mensuel impôt (avril)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-04-28',l:'Paie avril 2026',c:'paie',cl:'#22c55e'},
+{d:'2026-04-30',l:'DGFIP — Date limite déclaration revenus (papier)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-04-30',l:'CAF — Déclaration trimestrielle (T1)',c:'caf',cl:'#8b5cf6'},
+{d:'2026-05-01',l:'Fête du Travail',c:'ferie',cl:'#f59e0b'},
+{d:'2026-05-05',l:'CAF — Versement prestations (avril)',c:'caf',cl:'#8b5cf6'},
+{d:'2026-05-08',l:'Victoire 1945',c:'ferie',cl:'#f59e0b'},
+{d:'2026-05-14',l:'Ascension',c:'ferie',cl:'#f59e0b'},
+{d:'2026-05-15',l:'DGFIP — Acompte mensuel impôt (mai)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-05-22',l:'DGFIP — Déclaration en ligne (zone 1)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-05-25',l:'Lundi de Pentecôte',c:'ferie',cl:'#f59e0b'},
+{d:'2026-05-27',l:'Paie mai 2026',c:'paie',cl:'#22c55e'},
+{d:'2026-05-29',l:'DGFIP — Déclaration en ligne (zone 2)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-06-01',l:'Mutations — Publication résultats mouvement',c:'carriere',cl:'#ec4899'},
+{d:'2026-06-05',l:'DGFIP — Déclaration en ligne (zone 3)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-06-05',l:'CAF — Versement prestations (mai)',c:'caf',cl:'#8b5cf6'},
+{d:'2026-06-15',l:'DGFIP — Acompte mensuel impôt (juin)',c:'dgfip',cl:'#ef4444'},
+{d:'2026-06-25',l:'Paie juin 2026',c:'paie',cl:'#22c55e'},
+{d:'2026-06-30',l:'Carrière — Date limite demande temps partiel',c:'carriere',cl:'#ec4899'},
+];
+const catNames={paie:'Paie',dgfip:'DGFIP',caf:'CAF',ferie:'Férié',carriere:'Carrière',cpam:'CPAM',retraite:'Retraite'};
+const catBg={paie:'rgba(34,197,94,.12)',dgfip:'rgba(239,68,68,.12)',caf:'rgba(139,92,246,.12)',ferie:'rgba(245,158,11,.12)',carriere:'rgba(236,72,153,.12)'};
+
+function renderEch(filter){
+  const list=document.getElementById('ech-list');
+  const items=filter==='all'?echeances:echeances.filter(e=>e.c===filter);
+  list.innerHTML=items.map(e=>`
+    <div class="ech-item" data-cat="${e.c}">
+      <div class="ech-dot" style="background:${e.cl}"></div>
+      <div class="ech-date">${formatDate(e.d)}</div>
+      <div class="ech-label">${e.l}</div>
+      <div class="ech-cat" style="background:${catBg[e.c]||'rgba(255,255,255,.05)'};color:${e.cl}">${catNames[e.c]||e.c}</div>
+    </div>`).join('');
+}
+function formatDate(d){const[y,m,day]=d.split('-');const months=['','jan.','fév.','mars','avr.','mai','juin','juil.','août','sept.','oct.','nov.','déc.'];return`${parseInt(day)} ${months[parseInt(m)]} ${y}`}
+function filterEch(cat){
+  document.querySelectorAll('.ech-tab').forEach(t=>t.classList.remove('active'));
+  event.target.classList.add('active');
+  renderEch(cat);
+}
+renderEch('all');
+</script>
+
+<script src="pwa-register.js"></script>
+</body>
+</html>

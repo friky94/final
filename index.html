@@ -1,0 +1,186 @@
+// ============================================================
+// data-metier.js — Données métier étendues pour agents FP
+// Ajouter dans index.html : <script src="data-metier.js"></script>
+// Puis appeler CalAdminData.getAllEcheances() pour tout récupérer
+// ============================================================
+
+window.CalAdminData = (function () {
+  'use strict';
+
+  // ---- DATES DE PAIE 2026 (Fonction Publique d'État) ----
+  // Dates habituelles : avant-dernier jour ouvré du mois
+  const paiesFPE2026 = [
+    { date: '2026-01-27', label: 'Paie janvier 2026' },
+    { date: '2026-02-25', label: 'Paie février 2026' },
+    { date: '2026-03-27', label: 'Paie mars 2026' },
+    { date: '2026-04-28', label: 'Paie avril 2026' },
+    { date: '2026-05-27', label: 'Paie mai 2026' },
+    { date: '2026-06-25', label: 'Paie juin 2026' },
+    { date: '2026-07-28', label: 'Paie juillet 2026' },
+    { date: '2026-08-27', label: 'Paie août 2026' },
+    { date: '2026-09-25', label: 'Paie septembre 2026' },
+    { date: '2026-10-28', label: 'Paie octobre 2026' },
+    { date: '2026-11-26', label: 'Paie novembre 2026' },
+    { date: '2026-12-18', label: 'Paie décembre 2026 (avancée)' },
+  ];
+
+  // ---- JOURS FÉRIÉS 2026 ----
+  const feries2026 = [
+    { date: '2026-01-01', label: 'Jour de l\'An' },
+    { date: '2026-04-06', label: 'Lundi de Pâques' },
+    { date: '2026-05-01', label: 'Fête du Travail' },
+    { date: '2026-05-08', label: 'Victoire 1945' },
+    { date: '2026-05-14', label: 'Ascension' },
+    { date: '2026-05-25', label: 'Lundi de Pentecôte' },
+    { date: '2026-07-14', label: 'Fête nationale' },
+    { date: '2026-08-15', label: 'Assomption' },
+    { date: '2026-11-01', label: 'Toussaint' },
+    { date: '2026-11-11', label: 'Armistice 1918' },
+    { date: '2026-12-25', label: 'Noël' },
+  ];
+
+  // ---- ÉCHÉANCES DGFIP 2026 ----
+  const dgfip2026 = [
+    { date: '2026-01-15', label: 'DGFIP — Acompte mensuel impôt (janvier)' },
+    { date: '2026-02-15', label: 'DGFIP — Acompte mensuel impôt (février)' },
+    { date: '2026-03-15', label: 'DGFIP — Acompte mensuel impôt (mars)' },
+    { date: '2026-04-15', label: 'DGFIP — Acompte mensuel impôt (avril)' },
+    { date: '2026-04-30', label: 'DGFIP — Date limite déclaration revenus (papier)' },
+    { date: '2026-05-15', label: 'DGFIP — Acompte mensuel impôt (mai)' },
+    { date: '2026-05-22', label: 'DGFIP — Déclaration en ligne (zone 1)' },
+    { date: '2026-05-29', label: 'DGFIP — Déclaration en ligne (zone 2)' },
+    { date: '2026-06-05', label: 'DGFIP — Déclaration en ligne (zone 3)' },
+    { date: '2026-06-15', label: 'DGFIP — Acompte mensuel impôt (juin)' },
+    { date: '2026-07-15', label: 'DGFIP — Acompte mensuel impôt (juillet)' },
+    { date: '2026-08-15', label: 'DGFIP — Acompte mensuel impôt (août)' },
+    { date: '2026-09-15', label: 'DGFIP — Acompte mensuel impôt (sept.)' },
+    { date: '2026-10-15', label: 'DGFIP — Taxe foncière (date limite)' },
+    { date: '2026-10-15', label: 'DGFIP — Acompte mensuel impôt (octobre)' },
+    { date: '2026-11-15', label: 'DGFIP — Acompte mensuel impôt (novembre)' },
+    { date: '2026-12-15', label: 'DGFIP — Taxe habitation résidences secondaires' },
+    { date: '2026-12-15', label: 'DGFIP — Acompte mensuel impôt (décembre)' },
+  ];
+
+  // ---- ÉCHÉANCES CAF 2026 ----
+  const caf2026 = [
+    { date: '2026-01-05', label: 'CAF — Versement prestations (décembre)' },
+    { date: '2026-02-05', label: 'CAF — Versement prestations (janvier)' },
+    { date: '2026-03-05', label: 'CAF — Versement prestations (février)' },
+    { date: '2026-04-06', label: 'CAF — Versement prestations (mars)' },
+    { date: '2026-05-05', label: 'CAF — Versement prestations (avril)' },
+    { date: '2026-06-05', label: 'CAF — Versement prestations (mai)' },
+    { date: '2026-07-06', label: 'CAF — Versement prestations (juin)' },
+    { date: '2026-08-05', label: 'CAF — Versement prestations (juillet)' },
+    { date: '2026-09-04', label: 'CAF — Versement prestations (août)' },
+    { date: '2026-10-05', label: 'CAF — Versement prestations (sept.)' },
+    { date: '2026-11-05', label: 'CAF — Versement prestations (octobre)' },
+    { date: '2026-12-04', label: 'CAF — Versement prestations (novembre)' },
+    { date: '2026-04-30', label: 'CAF — Déclaration trimestrielle (T1)' },
+    { date: '2026-07-31', label: 'CAF — Déclaration trimestrielle (T2)' },
+    { date: '2026-10-31', label: 'CAF — Déclaration trimestrielle (T3)' },
+  ];
+
+  // ---- ÉCHÉANCES CPAM / SANTÉ 2026 ----
+  const cpam2026 = [
+    { date: '2026-03-31', label: 'CPAM — Renouvellement carte vitale (si expirée)' },
+    { date: '2026-06-30', label: 'CPAM — Date limite attestation annuelle employeur' },
+    { date: '2026-10-01', label: 'CPAM — Campagne vaccination grippe (début)' },
+    { date: '2026-01-31', label: 'CPAM — Choix mutuelle obligatoire (si changement)' },
+  ];
+
+  // ---- RETRAITE CNRACL 2026 ----
+  const retraite2026 = [
+    { date: '2026-01-28', label: 'CNRACL — Versement pension (janvier)' },
+    { date: '2026-02-26', label: 'CNRACL — Versement pension (février)' },
+    { date: '2026-03-27', label: 'CNRACL — Versement pension (mars)' },
+    { date: '2026-04-29', label: 'CNRACL — Versement pension (avril)' },
+    { date: '2026-05-28', label: 'CNRACL — Versement pension (mai)' },
+    { date: '2026-06-26', label: 'CNRACL — Versement pension (juin)' },
+    { date: '2026-07-29', label: 'CNRACL — Versement pension (juillet)' },
+    { date: '2026-08-28', label: 'CNRACL — Versement pension (août)' },
+    { date: '2026-09-29', label: 'CNRACL — Versement pension (sept.)' },
+    { date: '2026-10-29', label: 'CNRACL — Versement pension (octobre)' },
+    { date: '2026-11-27', label: 'CNRACL — Versement pension (novembre)' },
+    { date: '2026-12-22', label: 'CNRACL — Versement pension (décembre)' },
+  ];
+
+  // ---- CONCOURS / MUTATIONS (périodes générales) ----
+  const carriere2026 = [
+    { date: '2026-01-15', label: 'Mutations — Ouverture des demandes (FPE)' },
+    { date: '2026-03-01', label: 'Mutations — Date limite dépôt demandes' },
+    { date: '2026-03-15', label: 'Concours — Publication calendrier concours internes' },
+    { date: '2026-06-01', label: 'Mutations — Publication résultats mouvement' },
+    { date: '2026-09-01', label: 'Mutations — Prise de poste rentrée' },
+    { date: '2026-10-15', label: 'Concours — Période inscriptions concours (automne)' },
+    { date: '2026-11-30', label: 'Concours — Date limite inscriptions (automne)' },
+    { date: '2026-06-30', label: 'Carrière — Date limite demande temps partiel (rentrée)' },
+    { date: '2026-03-31', label: 'Carrière — Date limite demande disponibilité' },
+    { date: '2026-12-31', label: 'Carrière — Fin période entretien professionnel annuel' },
+  ];
+
+  // ---- API PUBLIQUE ----
+  return {
+    paiesFPE: paiesFPE2026,
+    feries: feries2026,
+    dgfip: dgfip2026,
+    caf: caf2026,
+    cpam: cpam2026,
+    retraite: retraite2026,
+    carriere: carriere2026,
+
+    /**
+     * Retourne TOUTES les échéances combinées, triées par date
+     */
+    getAllEcheances() {
+      const all = [
+        ...paiesFPE2026.map((e) => ({ ...e, category: 'paie', color: '#22c55e' })),
+        ...feries2026.map((e) => ({ ...e, category: 'ferie', color: '#f59e0b' })),
+        ...dgfip2026.map((e) => ({ ...e, category: 'dgfip', color: '#ef4444' })),
+        ...caf2026.map((e) => ({ ...e, category: 'caf', color: '#8b5cf6' })),
+        ...cpam2026.map((e) => ({ ...e, category: 'cpam', color: '#06b6d4' })),
+        ...retraite2026.map((e) => ({ ...e, category: 'retraite', color: '#f97316' })),
+        ...carriere2026.map((e) => ({ ...e, category: 'carriere', color: '#ec4899' })),
+      ];
+      return all.sort((a, b) => a.date.localeCompare(b.date));
+    },
+
+    /**
+     * Retourne les échéances pour un mois donné (format: '2026-03')
+     */
+    getByMonth(yearMonth) {
+      return this.getAllEcheances().filter((e) => e.date.startsWith(yearMonth));
+    },
+
+    /**
+     * Retourne les N prochaines échéances à partir d'aujourd'hui
+     */
+    getUpcoming(count = 10) {
+      const today = new Date().toISOString().split('T')[0];
+      return this.getAllEcheances()
+        .filter((e) => e.date >= today)
+        .slice(0, count);
+    },
+
+    /**
+     * Retourne les échéances par catégorie
+     */
+    getByCategory(category) {
+      return this.getAllEcheances().filter((e) => e.category === category);
+    },
+
+    /**
+     * Liste des catégories disponibles
+     */
+    getCategories() {
+      return [
+        { id: 'paie', label: 'Paies', color: '#22c55e', icon: '💰' },
+        { id: 'ferie', label: 'Fériés', color: '#f59e0b', icon: '🎉' },
+        { id: 'dgfip', label: 'DGFIP', color: '#ef4444', icon: '🏛️' },
+        { id: 'caf', label: 'CAF', color: '#8b5cf6', icon: '👨‍👩‍👧‍👦' },
+        { id: 'cpam', label: 'CPAM', color: '#06b6d4', icon: '🏥' },
+        { id: 'retraite', label: 'Retraite', color: '#f97316', icon: '🧓' },
+        { id: 'carriere', label: 'Carrière', color: '#ec4899', icon: '📈' },
+      ];
+    },
+  };
+})();
